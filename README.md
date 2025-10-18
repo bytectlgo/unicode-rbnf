@@ -1,4 +1,4 @@
-# Unicode RBNF (Go)
+# Unicode RBNF
 
 一个纯 Go 实现的[基于规则的数字格式化](https://icu-project.org/docs/papers/a_rule_based_approach_to_number_spellout/)（RBNF）库，使用 [Unicode 通用区域数据仓库](https://cldr.unicode.org)（CLDR）的规则。
 
@@ -194,13 +194,16 @@ for _, lang := range languages {
     - 非数字（`NaN`）
     - 无穷大（`Inf`）
 
-一些最终需要添加的功能：
+一些高级功能：
+
+- ✅ 十进制格式模式（`#,##0.00`）
+- ✅ 数字格式字符串（`==`）
+- ✅ 复数替换（`$(ordinal,one{st}...)`）
+
+待添加的功能：
 
 - ⏳ 真分数规则（`0.x`）
 - ⏳ 前置余数替换（`>>>` 或 `→→→`）
-- ⏳ 数字格式字符串（`==`）
-- ⏳ 十进制格式模式（`#,##0.00`）
-- ⏳ 复数替换（`$(ordinal,one{st}...)`）
 
 ## API 文档
 
@@ -306,7 +309,7 @@ MIT License
 
 ## 相关项目
 
-- Python 版本：[unicode-rbnf-py](unicode-rbnf)
+- Python 版本：[unicode-rbnf](https://github.com/rhasspy/unicode-rbnf)
 - CLDR 数据：https://github.com/unicode-org/cldr
 - ICU 项目：https://icu.unicode.org
 
